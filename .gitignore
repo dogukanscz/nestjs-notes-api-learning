@@ -1,0 +1,24 @@
+# İndirilen npm paketleri
+node_modules/
+
+# TypeScript tarafından oluşturulan JavaScript çıktıları
+dist/
+
+# Test kapsamı raporları
+coverage/
+
+# Gizli ortam değişkenleri
+.env
+.env.*
+
+# Örnek ortam dosyasının Git'e eklenmesine izin ver
+!.env.example
+
+# Log dosyaları
+*.log
+
+# macOS sistem dosyası
+.DS_Store
+
+# WebStorm'un kullanıcıya özel proje ayarları
+.idea/
