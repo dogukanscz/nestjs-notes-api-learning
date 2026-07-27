@@ -1,0 +1,27 @@
+### Bütün notları getir
+GET http://localhost:3000/notes
+
+### ID değeri 1 olan notu getir
+GET http://localhost:3000/notes/1
+
+### Yeni not ekle
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+  "text": "NestJS öğreniyorum"
+}
+
+### ID değeri 1 olan notu güncelle
+PATCH http://localhost:3000/notes/1
+Content-Type: application/json
+
+{
+  "text": "İlk not güncellendi"
+}
+
+### Olmayan bir notu getir
+GET http://localhost:3000/notes/999
+
+### ID değeri 1 olan notu sil
+DELETE http://localhost:3000/notes/1
